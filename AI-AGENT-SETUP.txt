@@ -1,0 +1,11 @@
+********************************************Workspace Setup**********************************************
+# 1. Move back to your main Deep Learning folder
+cd /mnt/d/DEEP-LEARNING
+
+# 2. Create the new project folder
+mkdir AI-Agent-Project
+cd AI-Agent-Project
+
+# 3. Initialize Git
+git init
+git branch -m main
