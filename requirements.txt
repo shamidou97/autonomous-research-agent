@@ -5,3 +5,5 @@ duckduckgo-search==6.1.0 # web search tool
 lxml>=5.0.0 # for parsing XML responses
 qdrant-client>=1.7.0 # for vector database storage
 httpx
+numpy       # <--- NEW: For data arrays
+matplotlib  # <--- NEW: For plotting charts
